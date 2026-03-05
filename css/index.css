@@ -1,0 +1,381 @@
+:root {
+  --beige: #f0f2f5;
+  --blue: #1877f2;
+  --darkblue: #1360c4;
+  --white: #fff;
+  --green: #42b72a;
+  --darkgreen: #369423;
+  --grey: #808080;
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+main {
+  width: 100%;
+  height: 100vh;
+  background: whitesmoke;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+main section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+main .left {
+  height: 46%;
+  width: 33%;
+  padding-left: 4.5rem;
+}
+
+main .left h1 {
+  font-size: 4rem;
+  color: var(--blue);
+}
+
+main .left p {
+  font-size: 1.7rem;
+  color: var(--grey);
+  line-height: 2.2rem;
+}
+
+main .right {
+  width: 27%;
+}
+
+main .right .box {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-radius: 0.8rem;
+  padding: 3rem 3rem 1.8rem 3rem;
+  box-shadow: 0rem 0rem 2rem 0rem grey;
+}
+
+main .right .box div:not(.checkbox) {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+main .checkbox {
+  margin: 0.5rem 0rem;
+}
+
+main .right .box input {
+  padding: 0.8rem;
+  border: 0.1rem #8080803b solid;
+  border-radius: 0.5rem;
+}
+
+main .right .box input::placeholder{
+  font-size: 0.8rem;
+}
+
+main .right .box input:focus{
+  color: var(--darkblue);
+  outline: 0.1rem solid var(--blue) ;
+  border: none;
+}
+main .right .box .checkbox span {
+  color: var(--blue);
+  font-weight: 600;
+} 
+
+
+main .right .wrong{
+  font-size: 0.8rem;
+}
+
+main .right .log .login {
+  padding: 0.5rem;
+  border-radius: 0.4rem;
+  font-size: 1.1rem;
+  color: white;
+  border: none;
+  background: var(--blue);
+  font-weight: 600;
+}
+
+main .right .log .login:hover {
+  background: var(--darkblue);
+  cursor: pointer;
+}
+
+main .right .log .password {
+  text-align: center;
+  margin: 1.5rem 0rem 0.4rem 0rem;
+  text-decoration: none;
+  color: var(--blue);
+  border-bottom: 0.1rem solid #80808047;
+  padding-bottom: 1rem;
+}
+
+main .right .log .password:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+main .right .box .new {
+  text-align: center;
+  margin-top: 1.8rem;
+}
+
+main .right .box .new button {
+  padding: 0.9rem;
+  border-radius: 0.5rem;
+  border: none;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background: var(--green);
+}
+
+main .right .box .new button:hover {
+  background: var(--darkgreen);
+  cursor: pointer;
+}
+
+main .create {
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+main .create p {
+  color: var(--grey);
+}
+
+main .create .page {
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--blue);
+}
+
+main .create .page:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.main {
+  width: 100%;
+  height: 100vh;
+  text-align: center;
+  background: whitesmoke;
+  display: flex;
+  justify-content: center;
+  padding-top: 2rem;
+  align-items: start;
+}
+
+.main input:focus{
+  outline: solid 0.1rem var(--blue);
+  color: var(--darkblue);
+  border: none;
+}
+.main .background {
+  background: white;
+  flex-basis: 41%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0rem 0rem 2rem 0rem grey;
+}
+
+.main .background .createacc {
+  margin-bottom: 1rem;
+  background: var(--blue);
+}
+
+.main .background .createacc h1 {
+  padding: 0.5rem;
+  color: white;
+  font-weight: 700;
+  font-size: 2rem;
+}
+
+.main .background .top .finputs {
+  display: flex;
+  justify-content: space-evenly;
+  text-align: start;
+  margin-bottom: 1.8rem;
+  width: 95%;
+}
+
+.main .background .top .finputs input {
+  padding: 0.5rem;
+  border-radius: 0.2rem;
+  border: #8080805c solid 0.1rem;
+  padding-right: 4rem;
+}
+
+.main .background .top .finputs input::placeholder {
+  color: var(--grey);
+  font-weight: 600;
+  font-size: 0.7rem;
+}
+
+.main .background .top .finputs p {
+  color: var(--blue);
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.main .background .midle {
+  display: flex;
+  width: 90%;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+
+.main .background .midle div {
+  width: 50%;
+}
+
+.main .background .midle .bd {
+  padding-left: 2rem;
+}
+.main .background .midle .bd input {
+  padding: 0.5rem;
+  border-radius: 0.2rem;
+  border: #8080805c solid 0.1rem;
+  padding-right: 4rem;
+  width: 92%;
+}
+
+.main .background .midle .bd p {
+  color: var(--blue);
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  text-align: start;
+  padding-left: 0.5rem;
+}
+
+.main .background .midle .gender {
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  padding-left: 3rem;
+  gap: 1rem;
+  font-weight: 600;
+}
+
+.main .background .midle .gender p {
+  color: var(--blue);
+}
+
+.main .background .midle .gender span {
+  color: rgb(77, 76, 76);
+}
+
+.main .background .bottom {
+  text-align: start;
+  padding-left: 2rem;
+  margin-bottom: 2rem;
+  margin-top: 1rem;
+}
+
+.main .background .bottom button {
+  padding: 0.8rem;
+  border-radius: 0.4rem;
+  border: none;
+  color: white;
+  font-weight: 600;
+  background: var(--darkblue);
+}
+
+.main .background .bottom button:hover {
+  cursor: pointer;
+}
+
+@media screen and (max-width: 992px) {
+  main {
+    flex-direction: column;
+    height: auto;
+  }
+
+  main .left {
+    padding-left: 0px;
+    width: 45%;
+    margin: 3rem 0rem;
+    text-align: center;
+  }
+
+  main .left h1 {
+    font-size: 3rem;
+  }
+
+  main .left p {
+    font-size: 1.4rem;
+  }
+  main .right {
+    width: 46%;
+  }
+
+  main .right .box {
+    padding: 3rem 2rem 1.8rem 2rem;
+    gap: 0.5rem;
+  }
+
+  main .right .box input {
+    padding: 0.9rem;
+  }
+
+  main .right .box .new {
+    margin-top: 1.2rem;
+  }
+
+  main .right .box .new button {
+    width: fit-content;
+    font-size: 1rem;
+  }
+
+  .main {
+    height: auto;
+  }
+
+  .main .background .top {
+    padding-left: 2rem;
+  }
+
+  .main .background .top .finputs {
+    flex-direction: column;
+  }
+
+  .main .background .top .finputs input {
+    text-align: center;
+    width: 100%;
+  }
+
+  .main .background .top .finputs .secondin {
+    margin-top: 1rem;
+  }
+
+  .main .background {
+    flex-basis: 75%;
+  }
+
+  .main .background .midle {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .main .background .midle .gender {
+    width: 65%;
+    margin-bottom: 1.5rem;
+  }
+
+  .main .background .midle .bd {
+    width: 100%;
+  }
+
+  .main .background .top .finputs input::placeholder {
+    text-align: start;
+  }
+}

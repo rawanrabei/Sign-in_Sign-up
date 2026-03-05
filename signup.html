@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <title>Rawan</title>
+  </head>
+  <body>
+    <div class="main">
+      <div class="background">
+        <section class="createacc">
+          <h1>Create Account</h1>
+        </section>
+        <form class="top" onsubmit="return signUpValidation()">
+          <div class="finputs">
+            <div>
+              <p id="firstName">First Name :</p>
+              <input id="firstNameInput" type="text" placeholder="Enter your first name" />
+            </div>
+            <div class="secondin">
+              <p id="lastName">Last Name :</p>
+              <input id="lastNameInput" type="text" placeholder="Enter your last name" />
+            </div>
+          </div>
+          <div class="finputs">
+            <div>
+              <p id="email">Email :</p>
+              <input id="emailInput" type="text" placeholder="Enter your email address" />
+            </div>
+
+            <div class="secondin">
+              <p id="phoneNum">Phone Number :</p>
+              <input id="phoneNumInput" type="number" placeholder="Enter your phone number" />
+            </div>
+          </div>
+          <div class="finputs">
+            <div>
+              <p id="password">Password :</p id="">
+              <input id="passwordInput" type="password" placeholder="Enter your password" />
+            </div>
+
+            <div class="secondin">
+              <p id="confirmation">Confirm Password :</p id="">
+              <input id="confirmationInput" type="password" placeholder="Confirm your password" />
+            </div>
+          </div>
+        </form>
+        <section class="midle">
+          <div class="gender">
+            <p id="gender">Gender :</p>
+            <div class="male">
+              <input id="genderMale" type="radio" name="gender" value="Male" />
+              <span>Male</span>
+            </div>
+            <div>
+              <input id="genderFemale" type="radio" name="gender" value="Female" />
+              <span>Female</span>
+            </div>
+          </div>
+          <div class="bd">
+            <p id="birth">Birthdate :</p>
+            <input id="birthInput" type="date" />
+          </div>
+        </section>
+        <section class="bottom">
+          <button onclick="resetAll()" class="reset">Reset</button>
+          <a href="welcome.html">
+            <button  onclick="return signUpValidation()" type="submit" class="register">Register</button>
+          </a>
+        </section>
+      </div>
+    </div>
+
+    
+    <script src="js/index.js"></script>
+  </body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <title>Rawan</title>
+  </head>
+  <body>
+    <main>
+      <section class="left">
+        <h1 class="fw-bold">Rawan Rabei</h1>
+        <p>Connect with friends and the world around you on Facebook.</p>
+      </section>
+      <section class="right">
+        <form
+          class="box pt-5"
+          action="welcome.html"
+          onsubmit="return signInValidation()"
+        >
+          <p class="text-danger fw-bold text-center d-none" id="invalidmail">
+            Invalid UserName or Password ⛔
+          </p>
+          <div class="Email">
+            <input
+              type="text"
+              placeholder="Email address or phone number"
+              id="email"
+            />
+            <input type="password" placeholder="Password" id="password" />
+          </div>
+          <div class="checkbox">
+            <input type="checkbox" name="" />
+            <span>Show Password</span>
+            <p
+              class="text-danger wrong mt-3 text-center d-none"
+              id="invalidpass"
+            >
+              Password should be more than
+              <span class="text-danger wrong fw-bold">6 characters</span>
+            </p>
+          </div>
+          <div class="log">
+            <button class="login">Log In</button>
+            <a class="password">Forget Password?</a>
+            <a href="signup.html" class="new">
+              <button type="button">Create New Account</button>
+            </a>
+          </div>
+        </form>
+        <div class="create">
+          <p>
+            <a href="" class="page">Create a Page</a> for a celebrity, brand or
+            business
+          </p>
+        </div>
+      </section>
+    </main>
+    <script src="js/index.js"></script>
+  </body>
+</html>
